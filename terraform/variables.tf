@@ -27,7 +27,7 @@ variable "vpc_id" {
 }
 
 variable "private_subnet_ids" {
-  description = "EC2 subnets (private)
+  description = "EC2 subnets (private)"
   type        = list(string)
 }
 
