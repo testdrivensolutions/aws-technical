@@ -5,7 +5,7 @@ data "aws_vpc" "this" {
 }
 
 data "aws_ssm_parameter" "ecs_ami" {
-    name = "/aws/service/ecs/optimized-ami/amazon-linux-2023/recommended/image_id"
+  name = "/aws/service/ecs/optimized-ami/amazon-linux-2023/recommended/image_id"
 }
 
 data "aws_default_tags" "current" {}

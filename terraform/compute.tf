@@ -8,15 +8,15 @@ resource "aws_launch_template" "ecs" {
     arn = aws_iam_instance_profile.instance.arn
   }
 
-tag_specifications {
-  resource_type = "instance"
-  tags          = data.aws_default_tags.current.tags
-}
+  tag_specifications {
+    resource_type = "instance"
+    tags          = data.aws_default_tags.current.tags
+  }
 
-tag_specifications {
-  resource_type = "volume"
-  tags          = data.aws_default_tags.current.tags
-}
+  tag_specifications {
+    resource_type = "volume"
+    tags          = data.aws_default_tags.current.tags
+  }
 
   user_data = base64encode("#!/bin/bash\necho ECS_CLUSTER=${aws_ecs_cluster.this.name} >> /etc/ecs/ecs.config\n")
 }

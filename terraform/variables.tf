@@ -1,7 +1,7 @@
 variable "region" {
   description = "Region deploying to"
-  type       = string
-  default    = "eu-west-2"
+  type        = string
+  default     = "eu-west-2"
 }
 
 variable "name" {
@@ -23,7 +23,7 @@ variable "instance_count" {
 
 variable "vpc_id" {
   description = "VPC deploying to"
-  type       = string
+  type        = string
 }
 
 variable "private_subnet_ids" {
