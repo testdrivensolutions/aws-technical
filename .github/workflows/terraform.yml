@@ -29,4 +29,5 @@ jobs:
         run: terraform validate -no-color
       - name: Plan
         run: terraform plan -no-color  
+        working-directory: ./terraform
         
