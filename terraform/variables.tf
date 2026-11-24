@@ -1,5 +1,5 @@
 variable "region" {
-  descripton = "Region deploying to"
+  description = "Region deploying to"
   type       = string
   default    = "eu-west-2"
 }
@@ -22,7 +22,7 @@ variable "instance_count" {
 }
 
 variable "vpc_id" {
-  descripton = "VPC deploying to"
+  description = "VPC deploying to"
   type       = string
 }
 
