@@ -1,4 +1,4 @@
-resource "aws_iam_role" "instance" {
+resource "aws_iam_role" "ecs_instance" {
   name = "${var.name}-ecs-instance-role"
 
   assume_role_policy = jsonencode({
