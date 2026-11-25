@@ -1,7 +1,7 @@
 resource "aws_launch_template" "ecs" {
   name_prefix            = "${var.name}-ecs-"
   image_id               = data.aws_ssm_parameter.ecs_ami.value
-  instance_type          = "t3.medium"
+  instance_type          = var.instance_type
   vpc_security_group_ids = [aws_security_group.instances.id]
 
   iam_instance_profile {
