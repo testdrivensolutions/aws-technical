@@ -3,5 +3,5 @@ output "cluster_name" {
 }
 
 output "asg_name" {
-  value = aws_autoscaling_group_ecs.name
+  value = aws_autoscaling_group.ecs.name
 }
