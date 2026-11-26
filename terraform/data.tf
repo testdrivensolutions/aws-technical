@@ -2,7 +2,7 @@ data "aws_region" "current" {}
 
 data "aws_vpc" "this" {
   id          = var.vpc_id
-  cidr_block  = ["0.0.0.0/0"] # error for candidate
+  cidr_block  = "0.0.0.0/0" # error for candidate
 }
 
 data "aws_ssm_parameter" "ecs_ami" {
