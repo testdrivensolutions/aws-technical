@@ -13,7 +13,7 @@ resource "aws_iam_role" "ecs_instance" {
 
 resource "aws_iam_role_policy_attachment" "ecs" {
   role       = aws_iam_role.ecs_instance.name
-  policy_arn = "arn:aws:iam::aws:policy/service-role/AmazonEC2ContainerServiceforEC2Role"
+  policy_arn = "arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy" # error for candidate
 }
 
 
