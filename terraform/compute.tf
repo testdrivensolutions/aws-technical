@@ -11,7 +11,6 @@ resource "aws_launch_template" "ecs" {
   tag_specifications {
     resource_type = "instance"
     tags          = data.aws_default_tags.current.tags
-    name          = "aws-ecs-ec2"
   }
 
   tag_specifications {

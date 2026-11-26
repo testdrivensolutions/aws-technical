@@ -7,6 +7,7 @@ provider "aws" {
       Environment = "dev"
       ManagedBy   = "terraform"
       Owner       = "EmmaHume"
+      Name        = "aws-ecs"
     }
   }
 }
