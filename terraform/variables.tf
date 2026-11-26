@@ -1,4 +1,4 @@
-variable "region" {
+variable "aws_region" {
   description = "Region deploying to"
   type        = string
   default     = "eu-west-2"
@@ -13,7 +13,7 @@ variable "name" {
 variable "instance_type" {
   description = "Size of instance to be used"
   type        = string
-  default     = "t3.medium"
+  default     = "t3.micro"
 }
 
 variable "instance_count" {

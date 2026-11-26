@@ -1,5 +1,5 @@
 resource "aws_launch_template" "ecs" {
-  name_prefix            = "${var.name}-ecs-"
+  name_prefix            = "${var.name}-ecs"
   image_id               = data.aws_ssm_parameter.ecs_ami.value
   instance_type          = var.instance_type
   vpc_security_group_ids = [aws_security_group.instances.id]
@@ -11,6 +11,7 @@ resource "aws_launch_template" "ecs" {
   tag_specifications {
     resource_type = "instance"
     tags          = data.aws_default_tags.current.tags
+    name          = "aws-ecs-ec2"
   }
 
   tag_specifications {
