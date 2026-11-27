@@ -5,7 +5,7 @@ resource "aws_ecs_cluster" "this" {
 
 resource "aws_cloudwatch_log_group" "app" {
   name              = "/ecs/${var.name}"
-  retention_in_days = 14
+  retention_in_days = 500 # error for candidate
 }
 
 resource "aws_ecs_task_definition" "app" {

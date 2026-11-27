@@ -25,10 +25,10 @@ jobs:
         uses: hashicorp/setup-terraform@v4
         with:
           terraform_version: "1.14.6"
-      - name: Formatting
-        run: terraform fmt --recursive
+      - name: Check formatting
+        run: terraform fmt --recursive # error for candidate
       - name: Initialize
         run: terraform init -backend=false -input=false
       - name: Validate
-        run: terraform validate -no-color
+        run: terraform validate -no-color && exit 1 # error for candidate
         
