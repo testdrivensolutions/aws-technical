@@ -6,7 +6,7 @@ provider "aws" {
       Project     = "aws-technical-interview"
       Environment = "dev"
       ManagedBy   = "terraform"
-      Owner       = "EmmaHume"
+      Owner       = "DevOps-Interviewers"
       Name        = "aws-ecs"
     }
   }
