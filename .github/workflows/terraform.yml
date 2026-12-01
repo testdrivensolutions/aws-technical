@@ -26,7 +26,7 @@ jobs:
         with:
           terraform_version: "1.14.6"
       - name: Check formatting
-        run: terraform fmt --recursive # error for candidate
+        run: terraform fmt -check --recursive
       - name: Initialize
         run: terraform init -backend=false -input=false
       - name: Validate

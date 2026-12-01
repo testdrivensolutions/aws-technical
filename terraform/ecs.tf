@@ -46,8 +46,8 @@ resource "aws_ecs_service" "app" {
   depends_on = [aws_autoscaling_group.ecs]
 }
 
-resource "aws_efs_file_system" "this" {
+resource "aws_efs_file_system" "app" {
 }
 
-resource "aws_efs_mount_target" "this" {
+resource "aws_efs_mount_target" "app" {
 }
