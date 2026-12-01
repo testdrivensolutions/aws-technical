@@ -40,8 +40,14 @@ resource "aws_ecs_service" "app" {
   name                = "${var.name}-app"
   cluster             = aws_ecs_cluster.this.id
   task_definition     = aws_ecs_task_definition.app.arn
-  scheduling_strategy = "DAEMON"
+  desired_count       = var.instance_count
   launch_type         = "EC2"
 
   depends_on = [aws_autoscaling_group.ecs]
+}
+
+resource "aws_efs_file_system" "this" {
+}
+
+resource "aws_efs_mount_target" "this" {
 }
