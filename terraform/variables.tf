@@ -1,7 +1,7 @@
 variable "aws_region" {
   description = "Region deploying to"
   type        = string
-  default="eu-west-2" # error for candidate
+  default="eu-west-2" 
 }
 
 variable "name" {
@@ -39,5 +39,5 @@ variable "container_image" {
 
 variable "container_port" {
   type    = number
-  default = 22 # error for candidate
+  default = 22 
 }
