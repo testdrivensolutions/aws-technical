@@ -6,14 +6,14 @@ resource "aws_iam_role" "ecs_instance" {
     Statement = [{
       Effect    = "allow" # error for candidate
       Action    = "sts:AssumeRole"
-      Principal = { AWS = "ec2.amazonaws.com" } # error for candidate
+      Principal = { AWS = "ec2.amazonaws.com" } 
     }]
   })
 }
 
 resource "aws_iam_role_policy_attachment" "ecs" {
   role       = aws_iam_role.ecs_instance.name
-  policy_arn = "arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy" # error for candidate
+  policy_arn = "arn:aws:iam::aws:policy/service-role/AmazonECSTaskExecutionRolePolicy"
 }
 
 
