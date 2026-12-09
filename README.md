@@ -6,7 +6,7 @@ AWS infrastructure managed with Terraform.
 - Candidates are to clone this repository from main. We ask candidates to create their own branch to allow them to edit and show their workings. They may chose which editor they want to use.
 - Candidates are not to push their working branch into main. Their branch should be removed once the interview has concluded.
 - No AWS account or deployments are required as part of the assessment. 
-- Candidates will need terraform installed locally.
+- Candidates will need terraform installed locally. See [SETUP.md](SETUP.md) to install it with mise.
 
 
 ### Rules
