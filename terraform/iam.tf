@@ -4,7 +4,7 @@ resource "aws_iam_role" "ecs_instance" {
   assume_role_policy = jsonencode({
     Version = "2012-10-17"
     Statement = [{
-      Effect    = "allow" # error for candidate
+      Effect    = "allow"
       Action    = "sts:AssumeRole"
       Principal = { AWS = "ec2.amazonaws.com" } 
     }]
