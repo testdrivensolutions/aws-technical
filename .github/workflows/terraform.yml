@@ -28,6 +28,5 @@ jobs:
       - name: Initialize
         run: terraform init -backend=false -input=false
       - name: Validate
-        continue-on-error: true # error for candidate
         run: terraform validate -no-color 
         
